@@ -1,17 +1,13 @@
-# pharmacy_manager
+# Pharmacy Manager (Offline Flutter)
 
-A new Flutter project.
+ဆေးဆိုင်ပိုင်ရှင်တစ်ဦးတည်း စီမံခန့်ခွဲရန် offline-first Flutter app ဖြစ်သည်။ Local SQLite database သုံးပြီး internet မလိုဘဲ အလုပ်လုပ်ပါသည်။
 
-## Getting Started
+## MVP
+- ဆေးစာရင်း: အမည်၊ category၊ unit၊ batch၊ expiry၊ ဝယ်/ရောင်းဈေး၊ stock၊ minimum stock
+- Stock ဝင်/အရောင်း stock ထွက် မှတ်တမ်းနှင့် low-stock dashboard
+- အရောင်းမှတ်တမ်း၊ ဝင်ငွေ၊ အသုံးစရိတ်၊ လက်ကျန်ငွေ
+- CSV backup/share
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Build
+Local: `flutter pub get && flutter run`
+Android APK: GitHub Actions workflow က release APK ကို build လုပ်ပြီး Actions artifact အဖြစ် ထုတ်ပေးပါသည်။
